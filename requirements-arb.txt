@@ -1,0 +1,15 @@
+# Install with: pip install -r requirements-arb.txt
+
+# Retrieval layer — runs locally, no API key needed
+scikit-learn
+rank_bm25
+numpy
+
+# Generation + serving layer
+fastapi
+uvicorn
+anthropic     # for generate-arb.py (Claude). Use `openai` instead if you
+              # switch generate-arb.py to OpenAI's API.
+
+# Only needed if you swap embedder_arb.TfidfEmbedder for OpenAIEmbedder
+# openai

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env-arb)",
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  }
+}
